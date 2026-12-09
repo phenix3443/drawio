@@ -1,0 +1,10 @@
+{
+  "title": "draw.io",
+  "description": "用于保存 draw.io 上的文件。",
+  "navigation": {
+    "项目介绍": "#overview",
+    "支持": "#support",
+    "问题反馈": "https://github.com/phenix3443/drawio/issues"
+  },
+  "badges": []
+}
